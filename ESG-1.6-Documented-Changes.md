@@ -80,6 +80,8 @@
   * Added Balanced Start Setting that standardizes Home Systems, smoothing out the play experience
     * Due to an intrinsic issue, Balanced Start does not work with Custom Factions as of late
 
+![balanced start systems](https://user-images.githubusercontent.com/97924925/183302662-4b6ed203-2948-410b-9be1-b6928568a256.png)
+
 * New Food Constructible
   * Added a new constructible that allows you to turn excess food into Major Population to help food factions scale properly, and incentivize other factions to dip into food. 
     * Unfortunately the following factions are excluded from this, for various reasons: Cravers (deemed too strong), Umbral Choir (deemed too strong), Hissho (deemed too strong), Riftborn (use Industry for Population) and Vodyani (use Essence for Population)
@@ -143,7 +145,8 @@
     * Strategic Cost remains unchanged
   * T0 Scientist Law now has a 30% premium to research techs from tiers not currently unlocked
   * Eliminated science cost increase penalty for researching techs within a tier beyond what was needed to unlock the next tier
-    * Increased tech costs on average to offset the above change 
+    * Increased tech costs on average to offset the above change
+![new esg tech costs](https://user-images.githubusercontent.com/97924925/183302655-c7fdced2-7a24-4c18-8d63-37e6618caf64.png) 
 
 * Laws and Diplomacy
   * Ownership Recovery
@@ -255,6 +258,7 @@ Approval and +33% Population Effects
   * Chapter 2 Militarist Goal changed from “Win 3 Battles with a Behemoth” to “Win 6 Battles”
   * Chapter 2 Militarist Reward changed from the 50 MP cap/pop building to a Weapon Module Relative to T4 Beams
   * Chapter 3.2 Militarist Reward changed from 5 Keii to Gouge of Tonatsi Behemoth Module
+![Hissho Quest Change Picture](https://user-images.githubusercontent.com/97924925/183302659-9100a31c-73b9-4d3e-9bd5-c14322cd8140.png)
 
 ### Horatio
 * Changed the scout’s starting weapon to an engine
@@ -274,6 +278,7 @@ Approval and +33% Population Effects
 * Changed the starting Xeno-Industrial Infrastructure and Public Private Partnerships to a Faction Variant that synergizes more with their intended playstyle
 * Buffed T4 Economy Building “Tower of Temporal Paradox” by adding a +2.5 Dust per Singularities Built on Empire value
 * Significantly Changed the Faction Quest
+![Riftborn Quest Change Picture - Copy](https://user-images.githubusercontent.com/97924925/183302869-737cbc09-2c92-4103-a89f-6d94d8205986.png)
  
 ### Sophons
 * Nerfed Faction Pact maximum bonus from 30% Science to 25% Science
