@@ -223,7 +223,8 @@ Approval and +33% Population Effects
 * Victory Rushing Balance Changes
   * Capped T5 Economy Wonder “Obelisk of All Space Time” required to win at 3, instead of scaling with Galaxy Size
   * Increased the buyout cost for ALL Wonders by 33% to stop people from rushing them so easily
-  * Doubled the amount of dust required for an Economy Victory from 1.5 Million to 3 Million
+  * Increased the Economy Victory Threshold from its previous value to 1.5 Million, then doubled it to 3 Million because 1.5 Million was still too low 
+    * Removed the Galaxy Size Scalar from Economy Victory
   * Reduced the Effectiveness of the Industry to Dust/Science Conversion Infinite System Improvements
   * Reduced “Planet Cracker Laboratory” and “Public 3D Printing” conversion from 50% to 33%
   * Reduced “Urgent AI Research” and “Emergency Labor Policy” conversion from 75% to 66%
@@ -302,122 +303,119 @@ Approval and +33% Population Effects
 * Nerfed the effects of T3 Strategics Quadrinix and Orichalix on System Development from 7.5% to 6% per System Level
 * Changed the Bereaved Quest Population’s bonus from its previous value to +60 Garrison Manpower on Strategic and +6 Manpower
 * Reduced damage of Vaulter’s Military Quest Reward “Hellraiser Torpedoes” to be more in line with other modules of a similar tier (50% reduction)
-Faction Pact bonus changed to “+1% Garrison Capacity per turn, scaling up to +30%”
-Vodyani
-Can now Un-deplete Planets
-Alms for Essence Infinite System Constructible now works anywhere in the Build Queue
-Changed the cost of the Population Constructible “Holy Proliferation” to cost 1 Industry instead of 1 Flat Turn (in addition to the escalating Essence Cost)
-Changed the Vodyani Scout’s Weapon Slot to a Weapon/Support slot
-Buffed the T4 Modules “All Must x IV” by reducing the Orichalix/Quadrinix cost from 4 to 2 
-Changed the Religious Chapter 1.2 Faction Quest Objective from “reach Cordial with a minor” to “discover 10 new nodes (or 50% of the galaxy)” 
-Minor Faction Balance Changes
-Removed the ability for Minor Factions to migrate to nearby systems
-Updated curios to include ALL Minor Factions instead of a subset of various ones
-Removed the “Increase Militarist Support in Systems” Assimilation Quest because it was too unreasonable to complete
-Added instead a “Build 4 Defensive Buildings” Assimilation Quest in its stead
-Removed all Garrison Per Turn Manpower Traits as they were generally useless, replacing them with Empire Manpower instead
-Changed Illo’s population bonus from its previous value to +2 Science, and an additional +1 Influence on Hot
-Changed Sowers’ population bonus to +1 Food, l +3 Industry on Fertile
-Changed Tikanan’s population bonus to +60 Garrison Capacity, +6 Manpower on Fertile
-Changed Bhagaba’s population bonus to +2 Influence, +2 Influence on Fertile
-Changed Amblyr’s population bonus to +2 Industry on Temperate, +2 Dust
-Changed Amblyr’s population political affinity from Pacifist to Industrialist TO Anti-Militarist
-Changed Harmony’s population bonus to +2 Science on Strategic Deposits, +0.2 Strategic Deposit Bonus (The Strategic Deposit Bonus scales with game speed)
-Changed Harmony’s T2 population collection to +55 Science, +25% Strategic Deposit Value on Systems with Harmony 
-Changed Gnashast’s population bonus to +100 Defensive Bombardment Damage, +0.2 Luxury Deposit Bonus (The Luxury Deposit Bonus scales with game speed)
-Changed Gnashast’s T2 population collection to +100 Defensive Bombardment, +25% Luxury Deposit Value on Systems with Gnashast
-Changed Kalmut’s population bonus to +2 Industry, +1 Bandwith
-Victory Conditions
-Increased the Economy Victory Threshold from its previous value to 1.5 Million, then doubled it to 3 Million because 1.5 Million was still too low 
-Removed the Galaxy Size Scalar from Economy Victory
-Additional Miscellaneous Changes
-Custom Faction Changes
-Anti-Depletion population bonus reverted to -1 Depletion per Turn
-Garrison Manpower per Turn Population Traits removed
-New Population Traits for extra deposit value (Strategic or Luxury)
-UE +100% Influence and 0.1 Influence to Industry made into its own trait
-Art Changes
-Nakalim and Craver variants of buildings were denoted as variants
-The following modules gained new/recolored icons:
-Ransacker Module
-Final Tier Ark FIDSI Modules
-Heart's Ward
-Hardened Shield Generators
-Cloak II
-EMP Disruption Field
-Basic Node Analyzer
-Advanced Node Analyzer
-Antimatter Regenerator
-Quadrinix Regenerator
-Antimatter Re-Shield
-Quadrinix Re-Shield
-The following empire improvements gained new/recolored icons:
-4D Spreadsheets
-Influential Traders
-Militarized Social Networks
-Exploratory Non-Detection Systems
-Opulent Frontiers
-Pre-Planned Unpacking
-Automated Prefabs
-Mercenary Contracting
-Letters of Marque
-Home-Cooked Rations
-Premium MREs
-Predictive Groceries
-Advanced Culinary Tourism
-Prompt Pioneering
-Environmental Optimization
-Applied Happiness Program
-Vulnerability Assessor
-Tactical Expertise
-Battlefield Analysis
-Agile Command
-Lethal Squadrons
-Aurigan Expansion
-Factory of Faith
-Cloth of Austerity
-Insatiable Maw
-Artificial Hive Minds
-Black Tax Authority
-Scavenger Contracting
-Safer Streets
-Pay It Forward
-Greased Wheels Association
-City Planner
-Undergoround Comprehension
-Studies of Those Enhanced by Dust
-Ecosystem Perfection
-Economical Adaptation
-Perfection of the Perfected
-Patriotic Shipyards
-Reuse and Recycle
-Strategic Privacy
-Sensor Suite
-Void Familiarity
-Echo Condensation
-Happy Nappers
-Burning Metal
-Happy Haunting
-Dispatch Engines
-Relentless Assault
-Improved Commercial Drives
-Chassis Optimization
-Martial Outlook
-Integrated Shells
-Lore Changes
-Riftborn Xeno-Industrial Infrastructure renamed to Hadeo-Industrial Infrastructure
-Riftborn Public-Private Partnerships renamed to Glacial-Sanitization Laboratories
-Sophon Graviton-shielded Laboratories renamed to Anti-Radiation Campuses
-Craver Xenotourism Agencies renamed to Xenobiological Incentives
-Craver Epigenetic Crop Seeding renamed to Alternative Food Programs
-Craver Pulvis Production renamed to Expendable Dust Expertise
-Craver National Museum renamed to Conquest Announcement Networks
-Craver Body Language Institute renamed to Body Language Programming
-Craver Punctuated Evolution Foundation renamed to Evolutionary Analysis Pens
-Craver Intergalactic Lectures renamed to Integalactic Hostages
-Craver Hazardous Mining Facility renamed to Hazardous Mining Hives
-Craver Pocket Laboratory renamed to Collaborative Research Academies
-Craver Dust Bonanza renamed to Dust-Consuming Collectors
-Craver School of Geniuses renamed to Aerial Drone Deployments
-Generic Skilltree Capstone renamed to Applicable Efficiencies
-Scrap Kings renamed to Theoretical Shipyards Bill
+* Faction Pact bonus changed to “+1% Garrison Capacity per turn, scaling up to +30%”
+### Vodyani
+* Can now Un-deplete Planets
+* Alms for Essence Infinite System Constructible now works anywhere in the Build Queue
+* Changed the cost of the Population Constructible “Holy Proliferation” to cost 1 Industry instead of 1 Flat Turn (in addition to the escalating Essence Cost)
+* Changed the Vodyani Scout’s Weapon Slot to a Weapon/Support slot
+* Buffed the T4 Modules “All Must x IV” by reducing the Orichalix/Quadrinix cost from 4 to 2 
+* Changed the Religious Chapter 1.2 Faction Quest Objective from “reach Cordial with a minor” to “discover 10 new nodes (or 50% of the galaxy)” 
+### Minor Faction Balance Changes
+* Removed the ability for Minor Factions to migrate to nearby systems
+* Updated curios to include ALL Minor Factions instead of a subset of various ones
+* Removed the “Increase Militarist Support in Systems” Assimilation Quest because it was too unreasonable to complete
+* Added instead a “Build 4 Defensive Buildings” Assimilation Quest in its stead
+* Removed all Garrison Per Turn Manpower Traits as they were generally useless, replacing them with Empire Manpower instead
+* Changed Illo’s population bonus from its previous value to +2 Science, and an additional +1 Influence on Hot
+* Changed Sowers’ population bonus to +1 Food, l +3 Industry on Fertile
+* Changed Tikanan’s population bonus to +60 Garrison Capacity, +6 Manpower on Fertile
+* Changed Bhagaba’s population bonus to +2 Influence, +2 Influence on Fertile
+* Changed Amblyr’s population bonus to +2 Industry on Temperate, +2 Dust
+* Changed Amblyr’s population political affinity from Pacifist to Industrialist TO Anti-Militarist
+* Changed Harmony’s population bonus to +2 Science on Strategic Deposits, +0.2 Strategic Deposit Bonus (The Strategic Deposit Bonus scales with game speed)
+* Changed Harmony’s T2 population collection to +55 Science, +25% Strategic Deposit Value on Systems with Harmony 
+* Changed Gnashast’s population bonus to +100 Defensive Bombardment Damage, +0.2 Luxury Deposit Bonus (The Luxury Deposit Bonus scales with game speed)
+* Changed Gnashast’s T2 population collection to +100 Defensive Bombardment, +25% Luxury Deposit Value on Systems with Gnashast
+* Changed Kalmut’s population bonus to +2 Industry, +1 Bandwith
+## Additional Miscellaneous Changes
+* Custom Faction Changes
+  * Anti-Depletion population bonus reverted to -1 Depletion per Turn
+  * Garrison Manpower per Turn Population Traits removed
+  * New Population Traits for extra deposit value (Strategic or Luxury)
+  * UE +100% Influence and 0.1 Influence to Industry made into its own trait
+## Art Changes
+* Nakalim and Craver variants of buildings were denoted as variants
+* The following modules gained new/recolored icons:
+  * Ransacker Module
+  * Final Tier Ark FIDSI Modules
+  * Heart's Ward
+  * Hardened Shield Generators
+  * Cloak II
+  * EMP Disruption Field
+  * Basic Node Analyzer
+  * Advanced Node Analyzer
+  * Antimatter Regenerator
+  * Quadrinix Regenerator
+  * Antimatter Re-Shield
+  * Quadrinix Re-Shield
+* The following empire improvements gained new/recolored icons:
+  * 4D Spreadsheets
+  * Influential Traders
+  * Militarized Social Networks
+  * Exploratory Non-Detection Systems
+  * Opulent Frontiers
+  * Pre-Planned Unpacking
+  * Automated Prefabs
+  * Mercenary Contracting
+  * Letters of Marque
+  * Home-Cooked Rations
+  * Premium MREs
+  * Predictive Groceries
+  * Advanced Culinary Tourism
+  * Prompt Pioneering
+  * Environmental Optimization
+  * Applied Happiness Program
+  * Vulnerability Assessor
+  * Tactical Expertise
+  * Battlefield Analysis
+  * Agile Command
+  * Lethal Squadrons
+  * Aurigan Expansion
+  * Factory of Faith
+  * Cloth of Austerity
+  * Insatiable Maw
+  * Artificial Hive Minds
+  * Black Tax Authority
+  * Scavenger Contracting
+  * Safer Streets
+  * Pay It Forward
+  * Greased Wheels Association
+  * City Planner
+  * Undergoround Comprehension
+  * Studies of Those Enhanced by Dust
+  * Ecosystem Perfection
+  * Economical Adaptation
+  * Perfection of the Perfected
+  * Patriotic Shipyards
+  * Reuse and Recycle
+  * Strategic Privacy
+  * Sensor Suite
+  * Void Familiarity
+  * Echo Condensation
+  * Happy Nappers
+  * Burning Metal
+  * Happy Haunting
+  * Dispatch Engines
+  * Relentless Assault
+  * Improved Commercial Drives
+  * Chassis Optimization
+  * Martial Outlook
+  * Integrated Shells
+## Lore Changes
+* Riftborn Xeno-Industrial Infrastructure renamed to Hadeo-Industrial Infrastructure
+* Riftborn Public-Private Partnerships renamed to Glacial-Sanitization Laboratories
+* Sophon Graviton-shielded Laboratories renamed to Anti-Radiation Campuses
+* Craver Xenotourism Agencies renamed to Xenobiological Incentives
+* Craver Epigenetic Crop Seeding renamed to Alternative Food Programs
+* Craver Pulvis Production renamed to Expendable Dust Expertise
+* Craver National Museum renamed to Conquest Announcement Networks
+* Craver Body Language Institute renamed to Body Language Programming
+* Craver Punctuated Evolution Foundation renamed to Evolutionary Analysis Pens
+* Craver Intergalactic Lectures renamed to Integalactic Hostages
+* Craver Hazardous Mining Facility renamed to Hazardous Mining Hives
+* Craver Pocket Laboratory renamed to Collaborative Research Academies
+* Craver Dust Bonanza renamed to Dust-Consuming Collectors
+* Craver School of Geniuses renamed to Aerial Drone Deployments
+* Generic Skilltree Capstone renamed to Applicable Efficiencies
+* Scrap Kings renamed to Theoretical Shipyards Bill
