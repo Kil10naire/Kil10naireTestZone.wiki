@@ -205,6 +205,7 @@ Approval and +33% Population Effects
     * The author of Automation Overhaul, Captain_Brian, has allowed us to merge his mod into ESG (though it has been modified slightly)
     * Automation is now much more intelligent when deciding what building to build next
     * New automation policy to automatically move population
+    * [Original Mod's Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2787602157)
   * Integrated AI Changes from the “Better AI Empires Mod” (Full Details in the original mod’s description)
     * [Original Mod's Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2602129157)
 * Miscellaneous
