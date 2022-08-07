@@ -14,7 +14,8 @@
   * Fixed an issue where Dictatorship’s innate doubling of Senator Skills from was not working properly
   * Fixed researching Climate Engineering making you unable to build Exoscience Stations
   * Fixed Dark Matter reward Academy Carrier being unbuildable due to a GUI error
-  * Fixed bug where Minor Factions run out of quests to give
+  * Fixed an issue with the Industrialist Law "New Deal" having a lower Influence cost than other laws of its tier
+  * Fixed an issue where Governor Heroes were not properly gaining XP when Buildings were completed, and systems were discovered
  
 * Building and Constructible Bugfixes
   * Fixed an issue where “Craft Guilds” would be available for construction on systems with no luxury deposits
@@ -23,10 +24,12 @@
   * Fixed an issue where “Autonomous Administration” was improperly scaling with Galaxy Size
   * Fixed an issue with “Endless Research Park and EndlessWorld” being constructible before reaching T2 Empire
   * Fixed an issue with various inconsistencies with ship role icons
+  * Fixed an issue where the Industry Cost of System Development was not properly scaling with Game Speed
 * Minor Faction Bugfixes
   * Fixed an issue where Minor Factions would run out of quests to give, rendering them unable to be assimilated
   * Fixed an issue where the “Happy Days” Assimilation Quest would sometimes require reaching over 100 Happiness
   * Fixed an issue where the Basryxo T3 Collection Law would look for sterile planets system wide instead of empire wide
+  * Fixed an issue where Minor Civilizations were providing inflated yields (especially manpower)
 
 
 
@@ -38,6 +41,10 @@
     * Fixed an issue where Price of Perfection would not properly scale with Game Speed
     * Fixed an issue where some splices would give conditional bonuses
     * Fixed an issue where the Horatio Quest Curio was searchable with less than the required 10,000 Dust
+  * Riftborn
+    * Fixed various GUI issues regarding their main population not producing Food
+    * Fixed an issue where excess food from Minor Populations was not working properly with Riftborn Population's innate inability to produce Food
+    * Fixed an issue where the T2 Economy Building "Cube of the Viceroy" was able to be queued up in multiple systems, despite being a unique building
   * Unfallen
     * Fixed an issue where the Unfallen Hero Capstone was applying Empire Wide instead of Systemwide
     * Fixed an issue where the Quest Reward “Koyasil Kinetics” was considered outdated when compared to “Basic Ultradense Slugs”
@@ -52,6 +59,7 @@
   * Umbral Choir
     * Fixed an issue where Umbral Choir using the “Purge” action would permanently enable instant colonization
     * Fixed an issue where the Faction Trait “Ghost Crew” was improperly applying to manpower modules
+    * Fixed an issue where the Industry cost of Terraforming was not properly scaling with Game Speed
   * Vaulters
     * Fixed an issue where the safety-net Titanium Deposit would not spawn on planets with a Titanium Deposit already present
     * Fixed a similar issue where the above would also sometimes spawn on Minor Faction systems
@@ -64,6 +72,7 @@
 * Population Bugfixes
   * Fixed an issue where “On Happy” and “On Anomaly” Population Traits were not granted an additional effect when boosted.
   * Fixed an issue where Militarist Population Traits would sporadically not have their effect
+ * Fixed an issue where many Major and Minor Populations were not applying their bonuses correctly
 
 * AI Bugfixes
   * Fixed an issue where AI Riftborn would spam Dilation Singularities with no rhyme or reason (they are disabled for AI Riftborn now
@@ -89,6 +98,19 @@
 * Game Speed Scaling 
   * Changed Deposit Value to now scale with game speed (On fast these deposits are doubled)
   * Buffed Anomaly Reduction and Planet Terraformation Industry Costs to scale with Game Speed (approximately halved on Fast)
+  * Changed Civilian Ship Movement to scale with Game Speed (Speed doubled on Fast)
+  * Updated Probe Regeneration and Stock to scale with Game Speed (Regeneration and Stock doubled on Fast, excluding turn 1)
+  * Updated Minor Faction Diplomacy costs to scale with Game Speed
+    * Fast unaffected, as the initial rework was designedd for Fast Speed, and is now properly being applied for Normal and slower speeds
+  * Updated the per-turn scaling of the Industrialist Law "YIMBY" and the Pacifist Law "Trusted Brokers" to properly scale with Game Speed on Normal and slower speeds
+  * Updated Minor Faction Scaling to properly scale with Game Speed (approximately doubled on Fast)
+  * Updated Trading Company XP to properly scale with Game Speed (approximately doubled on Fast)
+  * Updated Space Port Capacity to properly scale with Game Speed (increased to a maximum of 10 on Fast)
+* Riftborn  Game Speed Scaling
+  * Updated Population Constructible to create 2 Riftborn Population on Fast
+  * Doubled the Industry cost of the base Population Constructible to match the above change
+  * Reduced the Faction Quest Reward "Chassis Optimization" effect to -25% Population Constructible Cost, and the Hybrid effect to -12.5%
+  * Updated Manpower Conversion Constructibles to properly scale with Game Speed (approximately twice as efficient on Fast)
 * Deeds
   * Reduced the cost of the Military Deed “Annihilator Beam” from 1,000 Industry, 10 Antimatter and Adamantian to 300 industry, 2 Antimatter and Adamantian 
   * Reduced the cost of the Military Deed “Impregnable Shielding” from 300 Industry, 5 Antimatter and Adamantian to 80 industry, 2 Antimatter and Adamantian
@@ -117,6 +139,7 @@
   * Buffed Energy Fighters’ damage multiplier against Small/Medium/large ships from +40%/25%/10% to +100%/50%/25%
   * Buffed all fighters damage independent of the above change by around 20-30%
   * Nerfed T4 Empire Support Module “Antimatter Lock-On” effect to “8% Damage Bonus per target CP on Flotilla”, and it now only stacks ONCE per Flotilla
+  * Buffed the Plating Penetration of Missiles from 10% to 20% so their damage is not as negligible when not completely opted into
 
 
 * Ground Combat
@@ -160,6 +183,10 @@ Approval and +33% Population Effects
   * Buffed T1 Pacifist Law “Trusted Broker” from +100 Defensive Bombardment Damage per Population to +500 Defensive Bombardment Damage per Population in accordance with the manpower changes
   * Buffed Religious T0 “Righteous Fury” from “+15% Experience Per Turn on Heroes” to “+15% Experience on Heroes”
   * Buffed Dictatorship Innate Government Trait from “+25% Experience Per Turn on Heroes” to “+25% Experience on Heroes”
+  * Changed Blockades so they are possible during a Truce
+    * Buffed the Food Damage Blockades deal from 5 per CP to 15 per CP
+  * Nerfed the incredible scaling of T1 Ecologist Law "Green Fertility Bill" by changing the Food increase from a percentage to a flat value
+    * This includes the Horatio Specific Variant
 * Heroes and Skills
   * Changed Scavenger Capstone Skill to generate +2 of all Luxury Resources used in System Development 
   * Changed Eusocial Senator skill from x0.5 Positive Treaty Influence Cost (useless) to +0.5 Approval per Population on Empire, +30/50 Influence on Happy/Ecstatic Systems
@@ -262,8 +289,18 @@ Approval and +33% Population Effects
 
 ### Horatio
 * Changed the scout’s starting weapon to an engine
+* Horatio has undergone extensive tweaks in both Population and Faction Affinity
+  * Nerfed T3 Population Collection Bonus from 0.1% FIDSI per Original Empire Population on System to 0.05% FIDSI per Original Empire Population on System
+  * Nerfed Faction unique T4 Ecologist Law "All Hands Dictum" from 2% Industry and Science per Splice to 1.5% Industry and Science per Splice
+  * Nerfed Faction unique T2 Ecologist Law "Cool Collections" to +33% FIDSI from Population Collection, and +25% from Population Effect
+  * Buffed Splicing by reducing Initial Splice Cost to 2, and capping Maximum Splice Cost at 10
+  * Added Faction Specific Curios that are ensured to have a Minor Population within them
+    * These Curios require Curiosity Detection of T2, T3, and T4
+    * There are in total x2 T2 Curiosities, x3 T3 Curiosities, and x4 T4 Curiosities. 
+      * The relative power of the Minor Civilization within determines what Tier Curiosity Detection is required to find them.  
 ### Lumeris
 * Dust Conversion Infinite System Constructible now works anywhere in the Build Queue
+* Nerfed Black Tax Act to 20% Dust and 10 Dust Flat
 ### Nakalim
 * Changed so they get the weaker version of Arcological Administration
 * Buffed their Home System by ensuring it starts with a “Friendly Locals” anomaly
@@ -273,9 +310,11 @@ Approval and +33% Population Effects
 * Buffed the Chapter 4.1 Religious Faction Quest Goal by reducing the required converted systems from its previous value to 3, and removed the Map Size Scalar
 ### Riftborn
 * Changed the Ash planet in Riftborn’s Balanced Start home system to a Desert planet
+* Changed the starting Anomaly of a "Signal" to a "Ruins" Anomaly, as finding an additional Population was too powerful
 * Nerfed Faction Pact maximum bonus from 30% Industry to 20% Industry
 * Changed the “Scrap Kings” constructible to a System Improvement
 * Changed the starting Xeno-Industrial Infrastructure and Public Private Partnerships to a Faction Variant that synergizes more with their intended playstyle
+* Buffed the Industry cost to colonize Monsoon planets by lowering it to 160, keeping it in line with other Non-Fertile Planets
 * Buffed T4 Economy Building “Tower of Temporal Paradox” by adding a +2.5 Dust per Singularities Built on Empire value
 * Significantly Changed the Faction Quest
 ![Riftborn Quest Change Picture - Copy](https://user-images.githubusercontent.com/97924925/183302869-737cbc09-2c92-4103-a89f-6d94d8205986.png)
@@ -311,6 +350,8 @@ Approval and +33% Population Effects
 * Changed the Bereaved Quest Population’s bonus from its previous value to +60 Garrison Manpower on Strategic and +6 Manpower
 * Reduced damage of Vaulter’s Military Quest Reward “Hellraiser Torpedoes” to be more in line with other modules of a similar tier (50% reduction)
 * Faction Pact bonus changed to “+1% Garrison Capacity per turn, scaling up to +30%”
+* Reduced the dependence of Vaulters on lucking into higher tiered Strategic Resources by changing Filter Barges to grant a small amount (sub 1 across the board) of Titanium/Hyperium at System Development 2, Antimatter/Adamantian at System Development 3, and Orichalix/Quadrinix at System Development 4
+* Removed the penalty for Razing or Pillaging Vaulters Systems, as well as Increased the loot gained from Pillaging Vaulters Systems
 ### Vodyani
 * Can now Un-deplete Planets
 * Alms for Essence Infinite System Constructible now works anywhere in the Build Queue
@@ -319,6 +360,8 @@ Approval and +33% Population Effects
 * Buffed the T4 Modules “All Must x IV” by reducing the Orichalix/Quadrinix cost from 4 to 2 
 * Changed the Religious Chapter 1.2 Faction Quest Objective from “reach Cordial with a minor” to “discover 10 new nodes (or 50% of the galaxy)” 
 ### Minor Faction Balance Changes
+* Independent of the previously mentioned Game Speed Scaling changes, increased the growth of Minor Civilizations, as well as increasing their military growth so their fleets are usable more often
+* Changed the Minor Faction Diplomacy formula to mimic the precedent of the larger diplomacy rework
 * Removed the ability for Minor Factions to migrate to nearby systems
 * Updated curios to include ALL Minor Factions instead of a subset of various ones
 * Removed the “Increase Militarist Support in Systems” Assimilation Quest because it was too unreasonable to complete
@@ -335,6 +378,9 @@ Approval and +33% Population Effects
 * Changed Gnashast’s population bonus to +100 Defensive Bombardment Damage, +0.2 Luxury Deposit Bonus (The Luxury Deposit Bonus scales with game speed)
 * Changed Gnashast’s T2 population collection to +100 Defensive Bombardment, +25% Luxury Deposit Value on Systems with Gnashast
 * Changed Kalmut’s population bonus to +2 Industry, +1 Bandwith
+* Changed the Assimilation Goal of "Construct x Buildings" to have a cap of 15, instead of being a scaling 3 per system 
+* Minor Factions are now immune to blockades
+* Removed bonus Siege Damage from AI Pirates, they now deal Siege damage equivalent to a player-controlled Major Faction
 ## Additional Miscellaneous Changes
 * Custom Faction Changes
   * Anti-Depletion population bonus reverted to -1 Depletion per Turn
@@ -426,3 +472,4 @@ Approval and +33% Population Effects
 * Craver School of Geniuses renamed to Aerial Drone Deployments
 * Generic Skilltree Capstone renamed to Applicable Efficiencies
 * Scrap Kings renamed to Theoretical Shipyards Bill
+
