@@ -84,6 +84,9 @@
   * Added a new constructible that allows you to turn excess food into Major Population to help food factions scale properly, and incentivize other factions to dip into food. 
     * Unfortunately the following factions are excluded from this, for various reasons: Cravers (deemed too strong), Umbral Choir (deemed too strong), Hissho (deemed too strong), Riftborn (use Industry for Population) and Vodyani (use Essence for Population)
 
+* Game Speed Scaling 
+  * Changed Deposit Value to now scale with game speed (On fast these deposits are doubled)
+  * Buffed Anomaly Reduction and Planet Terraformation Industry Costs to scale with Game Speed (approximately halved on Fast)
 * Deeds
   * Reduced the cost of the Military Deed “Annihilator Beam” from 1,000 Industry, 10 Antimatter and Adamantian to 300 industry, 2 Antimatter and Adamantian 
   * Reduced the cost of the Military Deed “Impregnable Shielding” from 300 Industry, 5 Antimatter and Adamantian to 80 industry, 2 Antimatter and Adamantian
@@ -161,7 +164,7 @@ Approval and +33% Population Effects
   * Buffed “The Joy Initiative” Counselor Capstone Perk from 100% Happiness to 120% Happiness
     * This was done so Dictatorships could make better use of the “We Can Do It Law” (Grants bonus FIDSI for each approval point above 100%)
 * Luxury Resources
-  * Changed Benthic Gems to grant +2 or +3% FIDSI per System Level on Happy/Ecstatic, with an additional +5 FIDS per System Level
+  * Changed Benthic Gems to grant +2 or +3% FIDSI per System Level on Happy/Ecstatic, with an additional +5 Approval per System Level
   * Changed Superspuds to grant +4 FIDSI and +0.5 Luxury Deposit Value
   * Nerfed Virtual Artifacts from +100% Garrison Capacity to +15% Garrison Capacity per System Level
   * Much to the chagrin of whoever previously wrote these patch notes, Nerfed Hissho Specific Approval Luxuries as follows:
@@ -175,10 +178,10 @@ Approval and +33% Population Effects
     * Additionally, the Sophon Pacifist Questline Reward grants 100% Dust on Temperate instead of Sterile
     * Gas Warm Planet now has the Temperate tag instead of being a unique case of an untagged planet
   * Rebalanced Temperate Planet FIDS
-    * Toxic -> 16 Dust, 2 Food, 2 Industry, 2 Science
-    * Steppes -> 12 dust, 4 food, 1 Industry, 3 Science
-    * Savannah -> 12 dust, 4 food, 3 Industry, 1 Science
-    * Monsoon -> 8 dust, 6 food, 2 Industry, 2 Science
+    * Toxic 8 Dust, 3 Food, 2 Industry, 2 Science -> 16 Dust, 2 Food, 2 Industry, 2 Science
+    * Steppes 5 Dust, 4 Food, 2 Industry, 3 Science -> 12 dust, 4 food, 1 Industry, 3 Science
+    * Savannah 5 Dust, 4 Food, 3 Industry, 2 Science -> 12 dust, 4 food, 3 Industry, 1 Science
+    * Monsoon 4 Dust, 6 Food, 2 Industry, 2 Science -> 8 dust, 6 food, 2 Industry, 2 Science
 * Trade Company changes
   * Luxury yields lowered by 33%
   * Increased base dust by 50
@@ -190,8 +193,8 @@ Approval and +33% Population Effects
     * T3 Economy Diplomacy “Mutual Agreements” that allows for proposing Science and Trade Agreements, added to T3 Economy Technology “Commercial Frameworks”
     * T4 Economy Empire Improvement “Dust Memory Tracing” that grants +50% Trace Speed on Trading Company HQ, and +15% Trace Speed on Subsidiary added to 
     * T4 Economy Technology “Galactic Security Charter”
-    * T4 Economy Empire Improvement “Statistical Logistics Improvement” that grants +100% Food and Industry from Trade Routes on system, and -30% cost on Trade Company Improvements (ships and efficiency) added to T4 Economy Technology “Galactic Security Charter”
-     * T4 Economy Diplomacy “Strongarm Economics” that grants the ability to enforce Science and Trade Agreements as long as Pacifists are the leading party in the Senate, added to T4 Economy Technology “Galactic Security Charter”
+    * T4 Economy Empire Improvement “Statistical Logistics Improvement” that grants +100% Food and Industry from Trade Routes on system, and -30% cost on Trade Company Improvements (ships and efficiency) added to T4 Economy Technology “Galactic Security Charter” 
+    * T4 Economy Diplomacy “Strongarm Economics” that grants the ability to enforce Science and Trade Agreements as long as Pacifists are the leading party in the Senate, added to T4 Economy Technology “Galactic Security Charter”
  
 * Curiosity Changes
   * Rebalanced the likelihood of finding various rewards to be better in accordance with relative game time
@@ -209,10 +212,8 @@ Approval and +33% Population Effects
   * Integrated AI Changes from the “Better AI Empires Mod” (Full Details in the original mod’s description)
     * [Original Mod's Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=2602129157)
 * Miscellaneous
-  * Changed Deposit Value to now scale with game speed (On fast these deposits are doubled)
   * Increased the Overpopulation Penalty from 3.5 Approval to 5 Approval
   * Buffed Privateering Fleets no longer apply standard Approval Penalties for Razing Systems
-  * Buffed Anomaly Reduction and Planet Terraformation Industry Costs to scale with Game Speed (approximately halved on Fast)
   * Changed many tooltips to be more descriptive and/or not bugged 
   * Updated Approval Tooltips to provide Approval Thresholds (Mutinous, Unhappy, Content, Happy, Ecstatic, etc.)
   * Updated Hacking Related Tooltips to be disabled when Penumbra DLC is disabled
