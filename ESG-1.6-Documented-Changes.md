@@ -165,9 +165,9 @@ Approval and +33% Population Effects
   * Changed Superspuds to grant +4 FIDSI and +0.5 Luxury Deposit Value
   * Nerfed Virtual Artifacts from +100% Garrison Capacity to +15% Garrison Capacity per System Level
   * Much to the chagrin of whoever previously wrote these patch notes, Nerfed Hissho Specific Approval Luxuries as follows:
-  * Nerfed Transvine from +10/15 FIDS on Loyal/Devoted to +5/10 FIDS on Loyal/Devoted
-  * Nerfed Lost Cities from +1.5/2.5 FIDS per Pop on Loyal/Devoted to +0.5/1 FIDS per Pop on Loyal/Devoted
-  * Nerfed Benthic Gems from +5/7.5% FIDS per System Level on Loyal/Devoted to +2 or 3% FIDS per System Level on Loyal/Devoted
+    * Nerfed Transvine from +10/15 FIDS on Loyal/Devoted to +5/10 FIDS on Loyal/Devoted
+    * Nerfed Lost Cities from +1.5/2.5 FIDS per Pop on Loyal/Devoted to +0.5/1 FIDS per Pop on Loyal/Devoted
+    * Nerfed Benthic Gems from +5/7.5% FIDS per System Level on Loyal/Devoted to +2 or 3% FIDS per System Level on Loyal/Devoted
 * Temperate Tag Changes
   * Temperate is now the tag associated primarily with Dust (Cold = Science, Hot = Industry, Temperate = Dust)
     * As a result, many Dust foci are changed to follow this pattern
