@@ -6,3 +6,9 @@
 
 ![Riftborn Quest Change Picture - Copy](https://user-images.githubusercontent.com/97924925/183302869-737cbc09-2c92-4103-a89f-6d94d8205986.png)
 
+![Horatio quest eco](https://user-images.githubusercontent.com/97924925/183408280-ba7fccc2-ddeb-4db6-9201-2ee268574003.png)
+
+![horatio quest indy](https://user-images.githubusercontent.com/97924925/183408315-47e54b9c-2d3a-4ce8-a809-e49025027e82.png)
+
+![horatio quest rel](https://user-images.githubusercontent.com/97924925/183408333-b65b3c0f-8645-496d-8c86-d98916144f54.png)
+
