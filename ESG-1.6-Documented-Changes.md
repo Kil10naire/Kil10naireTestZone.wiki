@@ -297,7 +297,16 @@ Approval and +33% Population Effects
   * Added Faction Specific Curios that are ensured to have a Minor Population within them
     * These Curios require Curiosity Detection of T2, T3, and T4
     * There are in total x2 T2 Curiosities, x3 T3 Curiosities, and x4 T4 Curiosities. 
-      * The relative power of the Minor Civilization within determines what Tier Curiosity Detection is required to find them.  
+      * The relative power of the Minor Civilization within determines what Tier Curiosity Detection is required to find them.
+  * The Horatio Quest has also undergone changes
+
+![Horatio quest eco](https://user-images.githubusercontent.com/97924925/183409243-8f671ca1-2975-4732-838f-8117888df010.png)
+
+![horatio quest indy](https://user-images.githubusercontent.com/97924925/183408315-47e54b9c-2d3a-4ce8-a809-e49025027e82.png)
+
+![horatio quest rel](https://user-images.githubusercontent.com/97924925/183408333-b65b3c0f-8645-496d-8c86-d98916144f54.png)
+
+  
 ### Lumeris
 * Dust Conversion Infinite System Constructible now works anywhere in the Build Queue
 * Nerfed Black Tax Act to 20% Dust and 10 Dust Flat
