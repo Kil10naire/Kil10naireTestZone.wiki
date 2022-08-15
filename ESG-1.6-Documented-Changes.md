@@ -92,6 +92,8 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Added a Concede/Surrender/Give Up button in the form of a law called the “Stay Ahead Act” that kills your Empire and removes you from the game the turn after it is activated.
 * Galaxy Generation
   * Increased the number of T2 Luxuries that will Spawn by 50% to reduce hoarding opportunities
+  * Updated Starless Systems planet pool to also include Barren, Ice, Lava, and Ash.
+  * Updated Starless Systems planet pool to include 4-5 planet systems.
   * Added Balanced Galaxy Generation Setting that aims to reduce the volatility of constellations, smoothing out the play experience
   * Balanced Galaxy Generation normalizes the distribution of Luxury and Strategic Resources, as well as removing a significant number of 1-2 planet systems
   * Added Balanced Start Setting that standardizes Home Systems, smoothing out the play experience
@@ -114,7 +116,9 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Updated Minor Faction Scaling to properly scale with Game Speed (approximately doubled on Fast)
   * Updated Trading Company XP to properly scale with Game Speed (approximately doubled on Fast)
   * Updated Space Port Capacity to properly scale with Game Speed (increased to a minimum of 10 on Fast)
-  * Updated various Probe Related Faction Traits to properly scale with Game Speed in accordance with the previous changes, additionally added a +1/+2 Vision Radius increase 
+  * Updated various Probe Related Faction Traits to properly scale with Game Speed in accordance with the previous changes, additionally added a +1/+2 Vision Radius increase
+  * Updated Law Enactment cost to properly scale with Game Speed (approximately halved initial Influence Cost on Fast)
+  * Updated Initial Dust and Influence endowments to properly scale with Game Speed (Fast values the same, other speeds increased by 2x, 3x, 4x on Normal, Slow, Endless Speeds respectively)
 * Riftborn  Game Speed Scaling
   * Updated Population Constructible to create 2 Riftborn Population on Fast
   * Doubled the Industry cost of the base Population Constructible to match the above change
@@ -337,7 +341,7 @@ Approval and +33% Population Effects
 * Buffed the Industry cost to colonize Monsoon planets by lowering it to 160, keeping it in line with other Non-Fertile Planets
 * Buffed T4 Economy Building “Tower of Temporal Paradox” by adding a +2.5 Dust per Singularities Built on Empire value
 * Significantly Changed the Faction Quest
-![Riftborn Quest Change Picture - Copy](https://user-images.githubusercontent.com/97924925/183302869-737cbc09-2c92-4103-a89f-6d94d8205986.png)
+![riftborn quest update 2](https://user-images.githubusercontent.com/97924925/184733319-ea31f14c-b49a-41aa-bb5f-01fd97d55e35.png)
  
 ### Sophons
 * Nerfed Faction Pact maximum bonus from 30% Science to 25% Science
