@@ -50,11 +50,16 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Lumeris
     * Fixed a GUI issue where the Industry Quest reward was not displaying as a buyout-related Empire Upgrade
     * Fixed an issue where the Inflation-Reducing Constructible was not scaling properly with the re-vamped Inflation scaling, resulting in it being weaker than intended.
-    * Fixed a Vanilla issue regarding Lumeris' T3 Collection bonus where the Influence Provided was not displaying properly 
+    * Fixed a Vanilla issue regarding Lumeris' T3 Collection bonus where the Influence Provided was not displaying properly
+    * Fixed an issue where boosting an outpost with dust did not properly add to its growth like it does with other factions 
   * Riftborn
     * Fixed various GUI issues regarding their main population not producing Food
     * Fixed an issue where excess food from Minor Populations was not working properly with Riftborn Population's innate inability to produce Food
     * Fixed an issue where the T2 Economy Building "Cube of the Viceroy" was able to be queued up in multiple systems, despite being a unique building
+  * Sophons
+    * Fixed a Vanilla issue where the ENFER Systems "Illumination" and "Radiance" would start with no ownership, and thus start mutinous
+    * Fixed a Vanilla issue with the Final Step of the Scientist Questline where other Empires researching technologies from the Science and Exploration Tree would count for your quest completion
+    * Fixed a Vanilla issue where the ENFER System "Illumination" would start without a colony base, and thus start with negative growth and happiness
   * Unfallen
     * Fixed an issue where the Unfallen Hero Capstone was applying Empire Wide instead of Systemwide
     * Fixed an issue where the Quest Reward “Koyasil Kinetics” was considered outdated when compared to “Basic Ultradense Slugs”
@@ -267,6 +272,7 @@ Approval and +33% Population Effects
     * This was done as Empire Score is not truly indicative of relative Empire Power, and a stronger Empire having negative diplomatic pressure against a weaker one due to how the Score was calculated did not make much sense.
   * On Normal Speed, the universal quest “Seek the Unique” was changed from starting on turn 19 to starting on turn 10. 
   * While a system is actively under siege, the size of its Influence Radius is greatly reduced
+  * Updated the outpost action that costs manpower and steals growth to be relative to boosting outposts, so if both actions are enacted they balance out 
 * Victory Rushing Balance Changes
   * Capped T5 Economy Wonder “Obelisk of All Space Time” required to win at 3, instead of scaling with Galaxy Size
   * Increased the buyout cost for ALL Wonders by 33% to stop people from rushing them so easily
@@ -327,6 +333,7 @@ Approval and +33% Population Effects
 * Dust Conversion Infinite System Constructible now works anywhere in the Build Queue
 * Nerfed Black Tax Act to 20% Dust and 10 Dust Flat
 * Reworked White Market from scaling based off of friendly factions, to scaling based off of number of Trading Companies
+* Buffed the outpost cost by adding a flat 600 Dust Cost cap, additionally scaled the cost with Game Speed
 ### Nakalim
 * Changed so they get the weaker version of Arcological Administration
 * Buffed their Home System by ensuring it starts with a “Friendly Locals” anomaly
@@ -347,6 +354,13 @@ Approval and +33% Population Effects
  
 ### Sophons
 * Nerfed Faction Pact maximum bonus from 30% Science to 25% Science
+*Buffed the Sophon Faction Quest by making a few of the steps Goals and Rewards more reasonable
+    * Chapter 2.3 Militarist Goal changed from "Enact 1 Militarist Law for 4 Turns" to "Enact 1 Additional Militarist Law for 2 Turns"
+      * If you have 0 Militarist Laws enacted upon receiving this Quest Step, you will still only be required to enact 1.
+    * Chapter 2.2 Pacifist Reward changed from "80-150 Influence" to "250-400 Influence"
+    * Chapter 2.3 Pacifist Goal Changed from "Generate +15 Additional Influence per turn in 2 Systems" to "Generate 40 Influence per turn in 2 systems"
+    * Chapter 3 Pacifist Goal Changed from "Guard Radiance for 8 Turns (16 on Normal)" to "Guard Radiance for 4 Turns (8 on Normal)"
+![sophon quest update](https://user-images.githubusercontent.com/97924925/185252461-7b08b1aa-370e-445d-94ff-60c1a9053b25.png)
 ### Unfallen
 * Unfallen have received extensive innate changes
 * Buffed their Senator Skill from a flat 50/150/300 Health Restored per level and 100 Health Restored to 1/10/20% Health Restored per shot absorbed 
