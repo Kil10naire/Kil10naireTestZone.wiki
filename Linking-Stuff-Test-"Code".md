@@ -6,3 +6,10 @@
 
 ![riftborn quest update 2](https://user-images.githubusercontent.com/97924925/184733319-ea31f14c-b49a-41aa-bb5f-01fd97d55e35.png)
 
+* Chapter 2.3 Militarist Goal changed from "Enact 1 Militarist Law for 4 Turns" to "Enact 1 Additional Militarist Law for 2 Turns"
+  * If you have 0 Militarist Laws enacted upon receiving this Quest Step, you will still only be required to enact 1.
+* Chapter 2.2 Pacifist Reward changed from "80-150 Influence" to "250-400 Influence"
+* Chapter 2.3 Pacifist Goal Changed from "Generate +15 Additional Influence per turn in 2 Systems" to "Generate 40 Influence per turn in 2 systems"
+* Chapter 3 Pacifist Goal Changed from "Guard Radiance for 8 Turns (16 on Normal)" to "Guard Radiance for 4 Turns (8 on Normal)"
+![sophon quest update](https://user-images.githubusercontent.com/97924925/185252461-7b08b1aa-370e-445d-94ff-60c1a9053b25.png)
+
