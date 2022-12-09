@@ -20,6 +20,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Fixed an issue where Governor Heroes were not properly gaining XP when Buildings were completed, and systems were discovered
   * Fixed a GUI issue where the T4 Science Empire Upgrade "Prompt Pioneering" was not displaying as green-colored, like the other food upgrades
   * Fixed an ESG issue where newly built ships would only have 1 Action Point, even if they should have multiple
+  * Fixed an issue where the "Consumptive Caretakers" Faction Trait made anomaly reduction/enhancement Free instead of more Expensive
  
 * Building and Constructible Bugfixes
   * Fixed an issue where “Craft Guilds” would be available for construction on systems with no luxury deposits
@@ -205,12 +206,17 @@ _1.6 was originally implemented continuously, so some of its features may be pre
     * Dictatorship is now granted +50% Ownership Recovery Rate (Autocracy unaffected by these changes)
     * Systems under Hostile Influence have -50% Ownership Recovery Rate
   * Buffed Ecologist Law “All Hands Dictum” to now grant -10% (-15% on Republic) Population Boost cost reduction per turn, up to 50% (60% on Republic)
+    * This Law was further changed in accordance with the Anomaly Enhancement Updates, gaining -10% Anomaly Reduction Cost per turn (15% per turn on Republic), up to 50% (60% for Republic). This law also gains +10% Industry, Science, Dust on system per Terraformed Hot, Cold, Temperate Planet.
+    * In exchange, this Law lost +2% Science and Industry per Population Type. 
+    * Additionally, the Horatio unique variant was removed, as it is no longer needed. 
   * Buffed Ecologist Law “Cool Collections” from +20% Collection Bonus FIDSI and Approval and +15% Population Effects, to +50% Collection Bonus FIDSI and 
 Approval and +33% Population Effects
+  * Changed T5 Ecologist Law "Roughing It" to lose the Anomoly Reduction Industry Cost reduction per turn, as it was added to the changed All Hands Dictum
   * Nerfed T2 Scientist Law “Probe Deep” Probe Regeneration Speed from +100% to +50% Probe Regeneration Speed
   * Removed Federation Government Trait “No Penalty from Out-of-Power Representatives" and replaced it with “Approval while within Colonization Threshold”
   * Buffed T1 Pacifist Law “Trusted Broker” from +100 Defensive Bombardment Damage per Population to +500 Defensive Bombardment Damage per Population in accordance with the manpower changes
   * Buffed Religious T0 “Righteous Fury” from “+15% Experience Per Turn on Heroes” to “+15% Experience on Heroes”
+  * Changed Religious T1 "Blood from Stones" from granting Dust per blockaded Special Node, increased by Heroes on Empire, to "Gain 5x Ownership Bonus from Special Nodes on Systems". Unfallen and Umbral Choir are granted a reduced version that only grants 2x bonus. Vodyani are granted a special version that also includes their bonus Essence per Turn from the original version. 
   * Buffed Dictatorship Innate Government Trait from “+25% Experience Per Turn on Heroes” to “+25% Experience on Heroes”
   * Changed Blockades so they are possible during a Truce
     * Buffed the Food Damage Blockades deal from 5 per CP to 15 per CP
