@@ -20,7 +20,7 @@ _1.6 was originally implemented continuously, so some of its features may be pre
   * Fixed an issue where Governor Heroes were not properly gaining XP when Buildings were completed, and systems were discovered
   * Fixed a GUI issue where the T4 Science Empire Upgrade "Prompt Pioneering" was not displaying as green-colored, like the other food upgrades
   * Fixed an ESG issue where newly built ships would only have 1 Action Point, even if they should have multiple
-  * Fixed an issue where the "Consumptive Caretakers" Faction Trait made anomaly reduction/enhancement Free instead of more Expensive
+  * Fixed an ESG issue where the "Consumptive Caretakers" Faction Trait made anomaly reduction/enhancement Free instead of more Expensive
  
 * Building and Constructible Bugfixes
   * Fixed an issue where “Craft Guilds” would be available for construction on systems with no luxury deposits
