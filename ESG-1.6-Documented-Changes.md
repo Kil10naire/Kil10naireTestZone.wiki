@@ -273,6 +273,16 @@ Approval and +33% Population Effects
 * Curiosity Changes
   * Rebalanced the likelihood of finding various rewards to be better in accordance with relative game time
     * Affected Curiosities are: Various T2 and T3 Luxury Resources, Hero XP (Rebalanced to 0 as it was bugged), Various Battle Tactics Cards (some were outright removed as they were moved to the Military Tech Tree)
+  * Added several new unique buildings, mostly military related, as discoverable rewards from Curiosities. Effects only modify ships constructed in the system with the new buildings.
+    * Defensive Cultural Architecture [280 Industry, 5 Titanium/Hyperium] (+1,000 Defensive Bombardment Damage, +100 Enrollment Rate, +15% Defending Troops Health)
+    * Crew Cannery [420 Industry, 5 Titanium/Hyperium] (+15% Ship Manpower Capacity on Ships, +30% Invasion Manpower on Ships)
+    * Endless Observer [420 Industry, 5 Titanium/Hyperium] (+15% Vision Range on Ships)
+    * Preemptive Identification [840 Industry, 5 Titanium/Hyperium] (-20% Enemy Invasion Manpower Limit)
+    * Material Analysis Yards [840 Industry, 5 Adamantium] (+15% Health on Ships)
+    * Physics Remapping Facility [840 Industry, 5 Antimatter] (+1 Movement Speed on Ships)
+    * Council of Heroes [1,120 Industry, 5 Titanium/Hyperium/Adamantium/Antimatter] (Allows passage of the first law from every Political Party)
+    * Cathedral of Heroism [1,120 Industry, 5 Titanium/Hyperium/Adamantium/Antimatter] (Grants +1% FIDSI per Governor on Systems with Governors, -50% Upkeep on System)
+    * Smuggler Militias [1,120 Industry, 5 Titanium/Hyperium] (Renders the System it's built on immune to the Economic Penalties from Blockades)
 * Market Changes
   * Rebalanced the various prices for items so they will not crash to zero and obliterate the economy as easily, as long as people are participating in the market
   * Changed Titanium specifically so it does not start with a 1 Dust Sell Price
