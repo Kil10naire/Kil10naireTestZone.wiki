@@ -13,3 +13,5 @@
 * Chapter 3 Pacifist Goal Changed from "Guard Radiance for 8 Turns (16 on Normal)" to "Guard Radiance for 4 Turns (8 on Normal)"
 ![sophon quest update](https://user-images.githubusercontent.com/97924925/185252461-7b08b1aa-370e-445d-94ff-60c1a9053b25.png)
 
+![new population collection 3](https://user-images.githubusercontent.com/79942510/211725761-9513e81c-c0b1-44b4-a7f8-c6683fe2a58c.png)
+
