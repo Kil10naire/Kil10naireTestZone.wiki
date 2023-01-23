@@ -482,6 +482,8 @@ Approval and +33% Population Effects
 * Changed the Assimilation Goal of "Construct x Buildings" to have a cap of 15, instead of being a scaling 3 per system 
 * Minor Factions are now immune to blockades
 * Removed bonus Siege Damage from AI Pirates, they now deal Siege damage equivalent to a player-controlled Major Faction
+* Changed many of the Minor Population's T3 bonus to something more useful
+  * ![Minor Population T3 Changes](https://user-images.githubusercontent.com/79942510/211725761-9513e81c-c0b1-44b4-a7f8-c6683fe2a58c.png)
 ## Additional Miscellaneous Changes
 * Custom Faction Changes
   * Anti-Depletion population bonus reverted to -1 Depletion per Turn
